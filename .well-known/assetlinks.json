@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.pulselab.pulse",
+        "sha256_cert_fingerprints": ["DB:FD:00:F5:0C:C0:9D:83:78:20:71:CE:FB:BC:51:47:86:A5:4A:46:27:9C:5E:86:29:41:B0:29:C8:E3:7A:C0"]
+      }
+    }]
 
